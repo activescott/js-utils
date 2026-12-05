@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.3.5](https://github.com/activescott/js-utils/compare/analytics@0.3.4...analytics@0.3.5) (2026-12-05)
+
+### Bug Fixes
+
+* accept react-router 8 as a peer ([#23](https://github.com/activescott/js-utils/issues/23)) ([415ec62](https://github.com/activescott/js-utils/commit/415ec62e3e37d770bf474d39f599ee2b45425539)), closes [activescott/personal#54](https://github.com/activescott/personal/issues/54)
+
 ## [0.3.4](https://github.com/activescott/js-utils/compare/analytics@0.3.3...analytics@0.3.4) (2026-09-10)
 
 ### Bug Fixes

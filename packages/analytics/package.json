@@ -1,6 +1,6 @@
 {
   "name": "@activescott/analytics",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "description": "PostHog analytics integration for React Router apps — provider, SPA pageview tracking, user identification, and reverse proxy helper",
   "type": "module",
   "main": "./dist/index.js",
