@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 26
           cache: npm
       - run: npm ci
       - run: npm run build
@@ -39,7 +39,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 26
           cache: npm
 
       - run: npm ci
@@ -86,7 +86,7 @@ jobs:
           # Node 24 ships with npm 11, which is required for npm's OIDC
           # trusted publishing (>=11.5.1). (Same constraint as
           # activescott/auth's ci.yaml — do not downgrade to Node 22.)
-          node-version: 24
+          node-version: 26
           cache: npm
           registry-url: https://registry.npmjs.org
 
